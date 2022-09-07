@@ -1,9 +1,9 @@
 Click on this [link](https://discord.com/api/oauth2/authorize?client_id=985864887806873670&permissions=66560&scope=bot) to add the bot to your server.
-> You must have Administrator or “Manage Server” permissions on the server to add a bot.
-> The bot requests the following permissions to work correctly:
+You must have Administrator or “Manage Server” permissions on the server to add a bot.
+The bot requests the following permissions to work correctly:
 > > Read Messages
 > > Read Message History
-> Please make sure that the checkboxes for these permission requests are ticked when you’re adding the bot to your server.
+Please make sure that the checkboxes for these permission requests are ticked when you’re adding the bot to your server.
 
 The Peritus Bot would then send a DM to the “Owner” of the Server with a unique “installation_id”. (This can take up to a minute).
 > This means that Peritus systems have acknowledged the addition of the bot to your server.
