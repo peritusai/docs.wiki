@@ -8,6 +8,8 @@ The bot requests the following permissions to work correctly:
 
 Please make sure that the checkboxes for these permission requests are ticked when you’re adding the bot to your server.
 
+![](https://i.ibb.co/BCRWV9d/discord-permissions.png)
+
 ## Step 2
 The Peritus Bot would then send a DM to the “Owner” of the Server with a unique “installation_id”. (This can take up to a minute).
 > This means that Peritus systems have acknowledged the addition of the bot to your server.
