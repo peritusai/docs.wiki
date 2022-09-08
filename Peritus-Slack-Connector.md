@@ -1,8 +1,6 @@
 <br/>
 
 ## How to find your Slack Workspace Url
-<br/>
-
 **Step 1**
 <br/>
 Open slack on browser or desktop app.
@@ -18,5 +16,22 @@ The community workspace url would be present below the community name as highlig
 ![](https://i.ibb.co/m5xGkf4/slack-workspace-id-2.png)
 <br/>
 <br/>
+<br/>
 
 ## How to find Peritus Connector Installation Id
+**Step 1**
+<br/>
+Open slack on browser or desktop app.
+Click on the apps at the bottom left to expand the app list.
+Click on **Peritus Connector** as highlighted in the image below.
+
+![](https://i.ibb.co/LSmRRMs/slack-connector-1.png)
+
+This will open the app home page.
+<br/>
+<br/>
+**Step 2**
+<br/>
+The installation id would be visible only to the slack admins as highlighted in the image below.
+
+![](https://i.ibb.co/B6MBjC1/slack-connector-2.png)
