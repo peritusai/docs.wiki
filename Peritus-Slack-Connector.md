@@ -35,3 +35,12 @@ This will open the app home page.
 The installation id would be visible only to the slack admins as highlighted in the image below.
 
 ![](https://i.ibb.co/B6MBjC1/slack-connector-2.png)
+
+<br/>
+<br/>
+
+## How to upload your Slack Archive
+<br/>
+Click on the link below and use the form for the upload.
+
+[Peritus Slack Archive Upload](https://script.google.com/a/peritus.ai/macros/s/AKfycby6fgLL92bKhaVX6biPs4ZWbbxzf1qqlq7PBYE/exec)
