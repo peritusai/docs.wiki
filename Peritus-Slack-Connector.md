@@ -82,7 +82,6 @@ Click on the **Integrations** tab on the channel panel as highlighted in the ima
 ![](https://i.ibb.co/zQBbCvY/slack-channel-2.png)
 
 <br/>
-<br/>
 
 **Step 3**
 <br/>
@@ -90,7 +89,6 @@ Click on the **Add an App** button on the channel panel as highlighted in the im
 
 ![](https://i.ibb.co/t2Vfmj3/slack-channel-3.png)
 
-<br/>
 <br/>
 
 **Step 4**
