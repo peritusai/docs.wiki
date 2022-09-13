@@ -83,6 +83,7 @@ Click on the **Integrations** tab on the channel panel as highlighted in the ima
 
 <br/>
 <br/>
+
 **Step 3**
 <br/>
 Click on the **Add an App** button on the channel panel as highlighted in the image below.
@@ -91,6 +92,7 @@ Click on the **Add an App** button on the channel panel as highlighted in the im
 
 <br/>
 <br/>
+
 **Step 4**
 <br/>
 Search for the app in the search box.
