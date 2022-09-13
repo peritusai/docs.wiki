@@ -67,9 +67,7 @@ The installation id would be visible only to the slack admins as highlighted in 
 **Step 1**
 <br/>
 Open slack on browser or desktop app.
-
 Click on the channel you want to add in the channels panel.
-
 Click on channel name in the main panel as highlighted in the image below.
 
 ![](https://i.ibb.co/bLrgK9C/slack-channel-1.png)
@@ -79,9 +77,9 @@ This will open the channel panel.
 <br/>
 **Step 2**
 <br/>
-The installation id would be visible only to the slack admins as highlighted in the image below.
+Select on the **Integrations** tab on the channel panel as highlighted in the image below.
 
-![](https://i.ibb.co/B6MBjC1/slack-connector-2.png)
+![](https://i.ibb.co/zQBbCvY/slack-channel-2.png)
 
 <br/>
 <br/>
