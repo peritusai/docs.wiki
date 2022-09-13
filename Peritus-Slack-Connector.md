@@ -63,6 +63,29 @@ The installation id would be visible only to the slack admins as highlighted in 
 <br/>
 <br/>
 
+## How to add a private channel to the connector
+**Step 1**
+<br/>
+Open slack on browser or desktop app.
+
+Click on the channel you want to add in the channels panel.
+
+Click on channel name in the main panel as highlighted in the image below.
+
+![](https://i.ibb.co/bLrgK9C/slack-channel-1.png)
+
+This will open the channel panel.
+<br/>
+<br/>
+**Step 2**
+<br/>
+The installation id would be visible only to the slack admins as highlighted in the image below.
+
+![](https://i.ibb.co/B6MBjC1/slack-connector-2.png)
+
+<br/>
+<br/>
+
 ## How to upload your Slack Archive
 <br/>
 Click on the link below and use the form for the upload.
