@@ -77,9 +77,26 @@ This will open the channel panel.
 <br/>
 **Step 2**
 <br/>
-Select on the **Integrations** tab on the channel panel as highlighted in the image below.
+Click on the **Integrations** tab on the channel panel as highlighted in the image below.
 
 ![](https://i.ibb.co/zQBbCvY/slack-channel-2.png)
+
+<br/>
+<br/>
+**Step 3**
+<br/>
+Click on the **Add an App** button on the channel panel as highlighted in the image below.
+
+![](https://i.ibb.co/t2Vfmj3/slack-channel-3.png)
+
+<br/>
+<br/>
+**Step 4**
+<br/>
+Search for the app in the search box.
+Click on the **Add** button present along side the app name in the apps list as highlighted in the image below.
+
+![](https://i.ibb.co/HD9Cg9X/slack-channel-4.png)
 
 <br/>
 <br/>
