@@ -6,12 +6,12 @@
 Click on the following link to visit the app homepage in slack:
 <br/>
 [Peritus Slack Connector](https://slack.com/apps/A027CU2L7P0)
-
 <br/>
 <br/>
 **Step 2**
 <br/>
 Select the workspace where you want to install the app from top right corner as highlighted in the image below.
+<br/>
 <br/>
 ![](https://i.ibb.co/L0X7QmQ/slack-connector-listing-1.png)
 
