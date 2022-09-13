@@ -94,6 +94,7 @@ Click on the **Add an App** button on the channel panel as highlighted in the im
 **Step 4**
 <br/>
 Search for the app in the search box.
+<br/>
 Click on the **Add** button present along side the app name in the apps list as highlighted in the image below.
 
 ![](https://i.ibb.co/HD9Cg9X/slack-channel-4.png)
