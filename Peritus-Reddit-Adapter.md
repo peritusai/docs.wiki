@@ -22,8 +22,12 @@ Click on **"create an app"** button at the bottom as highlighted below.
 <br/>
 Fill in the details required. For reference look at below snapshot:
 <br/>
-
-## Steps to generate App Credentials
+![](https://i.ibb.co/vvdqKcQ/reddit-2.png)
+<br/>
+Click on **"create app"** button at the bottom as highlighted above to complete the process.
+<br/>
+<br/>
+## Steps to see App Credentials
 After creating the app, the following personal use script and secret tokens need to be stored.
 These  parameters are sent as config parameters.
 
