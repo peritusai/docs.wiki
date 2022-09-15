@@ -1,14 +1,27 @@
-## Create a reddit app
+## Create A Reddit App
+**Step 1**
+<br/>
 
-Steps to generate client_id and secret-key credentials:
-Go to this link : https://www.reddit.com/prefs/apps and click create another app at the bottom.
+Go to the following link: 
+[Reddit Apps Link](https://www.reddit.com/prefs/apps)
+<br/>
+
+**_Some users are having trouble accessing the above link. Please try the following link in that case:_**
+[Reddit Old Apps Link](https://old.reddit.com/prefs/apps/)
+<br/>
+
+**Step 2**
+Click on **are you a developer? create an app...** button at the bottom as highlighted below.
+<br/>
+
+<br/>
+
+**Step 3**
 Fill in the details required. For reference look at below snapshot:
+<br/>
 
-
-
-
-
-After pressing the create app button, the following personal use script and secret tokens need to be stored.
+## Steps to generate App Credentials
+After creating the app, the following personal use script and secret tokens need to be stored.
 These  parameters are sent as config parameters.
 
 
