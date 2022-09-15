@@ -6,7 +6,8 @@ Go to the following link:
 [Reddit Apps Link](https://www.reddit.com/prefs/apps)
 <br/>
 
-**_Some users are having trouble accessing the above link. Please try the following link in that case:_**
+_Some users are having trouble accessing the above link. Please try the following link in that case:_
+
 [Reddit Old Apps Link](https://old.reddit.com/prefs/apps/)
 <br/>
 
