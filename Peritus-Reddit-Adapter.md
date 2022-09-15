@@ -12,8 +12,10 @@ _Some users are having trouble accessing the above link. Please try the followin
 <br/>
 
 **Step 2**
-Click on **are you a developer? create an app...** button at the bottom as highlighted below.
+Click on **"create an app"** button at the bottom as highlighted below.
 <br/>
+
+![](https://i.ibb.co/f2qkGFZ/reddit-1.png)
 
 <br/>
 
