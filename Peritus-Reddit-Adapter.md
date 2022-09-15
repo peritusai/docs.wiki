@@ -28,7 +28,9 @@ Click on **"create app"** button at the bottom as highlighted above to complete 
 <br/>
 <br/>
 ## How to see App Credentials
+After creating the app, you would be shown the client id and the secret key as highlighted below.
 <br/>
-![](https://i.ibb.co/PtrgR9r/reddit-3.png)After creating the app, you would be shown the client id and the secret key as highlighted below.
+
+![](https://i.ibb.co/PtrgR9r/reddit-3.png)
 <br/>
 <br/>
