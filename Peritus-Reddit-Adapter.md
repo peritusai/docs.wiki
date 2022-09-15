@@ -27,12 +27,8 @@ Fill in the details required. For reference look at below snapshot:
 Click on **"create app"** button at the bottom as highlighted above to complete the process.
 <br/>
 <br/>
-## Steps to see App Credentials
-After creating the app, the following personal use script and secret tokens need to be stored.
-These  parameters are sent as config parameters.
-
-
-
-Here WXLU… is the client_id and the value against the name secret(second highlight in the above snapshot) is the secret_key.
-After knowing the above credentials, we can access the reddit apis for all the public channels.
-Further, user/vendor provides info about  all the subreddit names for which we ingest the data using the reddit apis. 
+## How to see App Credentials
+<br/>
+![](https://i.ibb.co/PtrgR9r/reddit-3.png)After creating the app, you would be shown the client id and the secret key as highlighted below.
+<br/>
+<br/>
