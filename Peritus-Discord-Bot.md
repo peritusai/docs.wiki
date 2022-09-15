@@ -29,6 +29,16 @@ Make sure that the bot is added to all the channels which you want to be ingeste
 <br/>
 <br/>
 
+## How to find the Server ID
+Right click on the server in the left navigation column.
+<br/>
+Click on select **"Copy ID"** from the panel that opens up as highlighted below.
+<br/>
+
+![](https://i.ibb.co/BV7Q2TV/discord.png)
+<br/>
+<br/>
+
 ## How to find the Installation ID
 The Peritus Bot would send a DM to the “Owner” of the Server with a unique “installation_id”.
 <br/>
