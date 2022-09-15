@@ -27,7 +27,6 @@ The Peritus Bot would then send a DM to the “Owner” of the Server with a uni
 Make sure that the bot is added to all the channels which you want to be ingested by Peritus.
 > The bot will be added to public channels by default. <br/> Adding to channels with restricted permissions/roles would have to be done manually.
 <br/>
-<br/>
 
 ## How to find the Server ID
 Right click on the server in the left navigation column.
