@@ -46,11 +46,33 @@ See below section for further details.
 <br/>
 Go to the following link to see app details:
 <br/>
+
 [Telegram App](https://my.telegram.org/apps)
 <br/>
 <br/>
 App ID and App Hash would be shown as highlighted below:
 <br/>
+
 ![](https://i.ibb.co/cJTc99G/telegram-5.png)
+<br/>
+<br/>
+
+## Steps to configure Telegram in Peritus
+**Step 1**
+<br/>
+You have to enter the following details:
+> App ID<br/>App Hash<br/>Mobile Number
+<br/>
+
+**Step 2**
+<br/>
+You will receive an OTP on the mobile number entered above.
+<br/>
+You have to enter the same to authorise Peritus.
+<br/>
+
+**Step 3**
+<br/>
+Choose channels you want Peritus to get data from.
 <br/>
 <br/>
