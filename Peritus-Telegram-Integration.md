@@ -15,9 +15,11 @@ Please enter your registered mobile number as shown below:
 
 **Step 3**
 <br/>
-Fill in the details required. For reference look at below snapshot:
+Please enter the **Confirmation Code** as shown below:
 <br/>
-![](https://i.ibb.co/vvdqKcQ/reddit-2.png)
+_please note that you will receive the confirmation code on telegram app._
+<br/>
+![](https://i.ibb.co/SV6RRDf/telegram-2.png)
 <br/>
 Click on **"create app"** button at the bottom as highlighted above to complete the process.
 <br/>
