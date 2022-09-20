@@ -53,7 +53,7 @@ Go to the following link to see app details:
 App ID and App Hash would be shown as highlighted below:
 <br/>
 
-![](https://i.ibb.co/cJTc99G/telegram-5.png)
+![](https://i.ibb.co/QddfWKx/telegram-5.png)
 <br/>
 <br/>
 
