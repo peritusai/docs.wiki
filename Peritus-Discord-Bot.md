@@ -61,13 +61,15 @@ Enable the **Developer Mode**, as highlighted below:
 <br/>
 Right click on the server in the left navigation column.
 <br/>
-Click on select **"Copy ID"** from the panel that opens up as highlighted below.
+Click on select **"Copy ID"** from the panel that opens up, as highlighted below.
 <br/>
 ![](https://i.ibb.co/BV7Q2TV/discord.png)
 <br/>
 <br/>
 
 ## How to find the Installation ID
-The Peritus Bot would send a DM to the “Owner” of the Server with a unique “installation_id”.
+The Peritus Bot would send a DM to the “Owner” of the Server with a unique “Installation ID”, as highlighted below.
+<br/>
+![](https://i.ibb.co/ySXdhyv/discord-installation-id.png)
 <br/>
 <br/>
