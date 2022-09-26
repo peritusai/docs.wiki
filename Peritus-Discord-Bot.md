@@ -29,11 +29,40 @@ Make sure that the bot is added to all the channels which you want to be ingeste
 <br/>
 
 ## How to find the Server ID
+**Step 1**
+<br/>
+Go to the following link:
+<br/>
+[Discord Home](https://discord.com/channels/@me)
+<br/>
+<br/>
+**Step 2**
+<br/>
+Go to bottom left side of the page and click on the settings icon next to your discord id, as highlighted below:
+<br/>
+![](https://i.ibb.co/HrkMJ3x/discord-home.png)
+<br/>
+<br/>
+**Step 3**
+<br/>
+Click on the **Advanced** link in the AAP SETTINGS section, as highlighted below:
+<br/>
+![](https://i.ibb.co/Q907MYm/discord-settings.png)
+<br/>
+<br/>
+**Step 4**
+<br/>
+Enable the **Developer Mode**, as highlighted below:
+<br/>
+![](https://i.ibb.co/z6JJSzN/discord-advance.png)
+<br/>
+<br/>
+**Step 5**
+<br/>
 Right click on the server in the left navigation column.
 <br/>
 Click on select **"Copy ID"** from the panel that opens up as highlighted below.
 <br/>
-
 ![](https://i.ibb.co/BV7Q2TV/discord.png)
 <br/>
 <br/>
