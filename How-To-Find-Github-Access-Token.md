@@ -11,7 +11,7 @@ Go to your github account.
 Go to your profile and Click on the `Settings` from the expanded drop down
 <br>
 <br>
-![Screenshot 1944-07-29 at 10 27 32 AM](https://user-images.githubusercontent.com/50877070/197251859-de50a3d1-2495-4595-b74f-3df986e8be55.jpeg)
+<img src="https://user-images.githubusercontent.com/50877070/197251859-de50a3d1-2495-4595-b74f-3df986e8be55.jpeg" width=300>
 
 
 <br>
@@ -21,7 +21,7 @@ Go to your profile and Click on the `Settings` from the expanded drop down
 From menu on left, Click Developer settings
 <br>
 <br>
-![github_developer_setting_3](https://user-images.githubusercontent.com/50877070/197123041-295bd5a7-c5c3-4c3b-8e45-617de9b85408.jpeg)
+<img src="https://user-images.githubusercontent.com/50877070/197123041-295bd5a7-c5c3-4c3b-8e45-617de9b85408.jpeg" width=350>
 <br>
 
 **Step 4**
@@ -29,7 +29,7 @@ From menu on left, Click Developer settings
 Click on Personal access token dropdown and select `Token (classic)` from dropdown
 <br>
 <br>
-![pat_menu_4](https://user-images.githubusercontent.com/50877070/197123472-3523ef08-f28a-4d9e-9d97-1cb2853099c0.jpeg)
+<img src="https://user-images.githubusercontent.com/50877070/197123472-3523ef08-f28a-4d9e-9d97-1cb2853099c0.jpeg" width=350>
 <br>
 
 **Step 5**
@@ -37,7 +37,7 @@ Click on Personal access token dropdown and select `Token (classic)` from dropdo
 Click on Generate new token.
 <br>
 <br>
-![github_generate_token_6](https://user-images.githubusercontent.com/50877070/197123794-cb81d12e-7fa8-4e79-b48b-bfae37791168.jpeg)
+<img src="https://user-images.githubusercontent.com/50877070/197123794-cb81d12e-7fa8-4e79-b48b-bfae37791168.jpeg" width=900>
 <br>
 
 
@@ -46,7 +46,7 @@ Click on Generate new token.
 Select No expiration, from token expiry dropdown
 <br>
 <br>
-![token_expiry_7](https://user-images.githubusercontent.com/50877070/197123942-46d49e32-5359-4f9d-a667-9780b1d2ef11.jpeg)
+<img src="https://user-images.githubusercontent.com/50877070/197123942-46d49e32-5359-4f9d-a667-9780b1d2ef11.jpeg" width=350>
 <br>
 
 **Step 7**
@@ -66,5 +66,5 @@ Copy the token generated and provide to Peritus
 <br>
 <br>
 
-![Screenshot 1944-07-29 at 10 57 35 AM](https://user-images.githubusercontent.com/50877070/197251613-27ddb8a6-31cc-4859-9b12-f91936fa529d.jpeg)
+<img src="https://user-images.githubusercontent.com/50877070/197251613-27ddb8a6-31cc-4859-9b12-f91936fa529d.jpeg" width=700>
 
