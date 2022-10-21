@@ -11,7 +11,8 @@ Go to your github account.
 Go to your profile and Click on the `Settings` from the expanded drop down
 <br>
 <br>
-![github_profile_dropdown_1](https://user-images.githubusercontent.com/50877070/197122504-991bdafc-86ee-4278-8b55-c20e0ee97c38.jpeg)
+![Screenshot 1944-07-29 at 10 27 32 AM](https://user-images.githubusercontent.com/50877070/197251859-de50a3d1-2495-4595-b74f-3df986e8be55.jpeg)
+
 
 <br>
 
@@ -51,9 +52,11 @@ Select No expiration, from token expiry dropdown
 **Step 7**
 <br>
 Allow the following access in repo section and user section and Generate token
-![token_repo_access_8](https://user-images.githubusercontent.com/50877070/197124090-596f965b-d0ca-4842-9c8e-68e1f654846c.jpeg)
 <br>
-![token_user_access_9](https://user-images.githubusercontent.com/50877070/197124325-07b4e5fb-161b-425f-a111-4eca4c220f8b.jpeg)
+<br>
+<img width="598" alt="Screenshot 1944-07-29 at 10 46 53 PM" src="https://user-images.githubusercontent.com/50877070/197252943-3c09b540-90d4-42ac-968f-aaef4276b63d.png">
+<br>
+<img width="597" alt="Screenshot 1944-07-29 at 10 51 12 PM" src="https://user-images.githubusercontent.com/50877070/197253375-f45d5140-27a5-4eb2-b380-f4a39651b329.png">
 <br>
 
 
@@ -62,5 +65,6 @@ Allow the following access in repo section and user section and Generate token
 Copy the token generated and provide to Peritus
 <br>
 <br>
-![token_save_11](https://user-images.githubusercontent.com/50877070/197124683-cd2c3b65-2393-4d8e-864c-0a3de2404c64.jpeg)
+
+![Screenshot 1944-07-29 at 10 57 35 AM](https://user-images.githubusercontent.com/50877070/197251613-27ddb8a6-31cc-4859-9b12-f91936fa529d.jpeg)
 
