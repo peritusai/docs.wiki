@@ -66,5 +66,5 @@ Copy the token generated and provide to Peritus
 <br>
 <br>
 
-<img src="https://user-images.githubusercontent.com/50877070/197251613-27ddb8a6-31cc-4859-9b12-f91936fa529d.jpeg" width=700>
 
+<img src="https://user-images.githubusercontent.com/50877070/198183598-f9cafca9-7db5-47bb-bf0d-6b2fd1e3c39a.jpg" width=700>
