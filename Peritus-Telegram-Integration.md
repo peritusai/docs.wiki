@@ -66,7 +66,7 @@ You have to enter the following details:
 
 **Step 2**
 <br/>
-You will receive an OTP on the mobile number entered above.
+You will receive an OTP in the telegram app.
 <br/>
 You have to enter the same to authorise Peritus.
 <br/>
